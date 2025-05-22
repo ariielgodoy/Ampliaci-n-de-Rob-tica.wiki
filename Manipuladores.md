@@ -1,1 +1,1 @@
-#Práctica 2: Implementación y simulación del modelo dinámico del robot.
+# Práctica 2: Implementación y simulación del modelo dinámico del robot.
