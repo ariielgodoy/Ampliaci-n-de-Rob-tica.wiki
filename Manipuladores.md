@@ -160,3 +160,5 @@ uma_arm_dynamics:
     g: 3.81
 
     q0: [0.785398, -0.785398]
+
+#Práctica 3: Control de Dinámicas Inversas
