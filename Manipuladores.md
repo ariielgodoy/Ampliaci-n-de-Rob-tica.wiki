@@ -326,7 +326,9 @@ gravity_compensation:
 
 ## Aplicación de fuerzas virtuales al robot.
 
-### Vídeo 1.
+### Efecto del cambio de los parámetros
+
+#### Vídeo 1.
 
 No se ha modificado el fichero.
 
@@ -360,7 +362,7 @@ impedance_controller:
 
 [insertar vídeo]
 
-### Vídeo 2.
+#### Vídeo 2.
 
 Se ha modificado la matriz M.
 
@@ -394,7 +396,7 @@ impedance_controller:
 
 [insertar vídeo]
 
-### Vídeo 3.
+#### Vídeo 3.
 
 Se ha modificado la matriz B.
 
@@ -428,7 +430,7 @@ impedance_controller:
 
 [insertar vídeo]
 
-### Vídeo 4.
+#### Vídeo 4.
 
 Se ha modificado la matriz K
 
@@ -459,5 +461,143 @@ impedance_controller:
     B: [100.0, 0.0, 0.0, 100.0]
 
     K: [1250.0, 0.0, 0.0, 1250.0]
+
+[insertar vídeo]
+
+### Visualización cambio de impedancias en ejes X e Y
+
+#### Vídeo 1.
+
+Alta impedancia en X e Y
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [2.0, 0.0, 0.0, 2.0]
+
+    B: [100.0, 0.0, 0.0, 100.0]
+
+    K: [300.0, 0.0, 0.0, 300.0]
+
+[insertar vídeo]
+
+#### Vídeo 2.
+
+Baja impedancia en X e Y
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [0.2, 0.0, 0.0, 0.2]
+
+    B: [10.0, 0.0, 0.0, 10.0]
+
+    K: [20.0, 0.0, 0.0, 20.0]
+
+[insertar vídeo]
+
+#### Vídeo 3.
+
+Alta impedancia en Y y baja impedancia en el eje X
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [0.2, 0.0, 0.0, 2.0]
+
+    B: [10.0, 0.0, 0.0, 100.0]
+
+    K: [30.0, 0.0, 0.0, 300.0]
+
+[insertar vídeo]
+
+#### Vídeo 4.
+
+Alta impedancia en X y baja impedancia en Y
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [2.0, 0.0, 0.0, 0.2]
+
+    B: [100.0, 0.0, 0.0, 10.0]
+
+    K: [300.0, 0.0, 0.0, 30.0]
 
 [insertar vídeo]
