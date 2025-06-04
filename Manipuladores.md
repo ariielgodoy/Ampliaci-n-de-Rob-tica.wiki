@@ -601,3 +601,23 @@ impedance_controller:
     K: [300.0, 0.0, 0.0, 30.0]
 
 [insertar vídeo]
+
+## Cambio en el punto de equilibrio
+
+### Vídeo 1
+
+x=x0,y=y0
+
+[insertar vídeo]
+
+### Vídeo 2
+
+x=x1,y=y1
+
+[insertar vídeo]
+
+### Vídeo 3
+
+x=x2,y=y2
+
+[insertar vídeo]
