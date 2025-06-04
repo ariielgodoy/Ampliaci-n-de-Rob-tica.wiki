@@ -321,3 +321,143 @@ gravity_compensation:
     q0: [0.785398, -0.785398]
 
 [insertar vídeo]
+
+# Práctica 4. Control de Impedancia.
+
+## Aplicación de fuerzas virtuales al robot.
+
+### Vídeo 1.
+
+No se ha modificado el fichero.
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [1.0, 0.0, 0.0, 1.0]
+
+    B: [100.0, 0.0, 0.0, 100.0]
+
+    K: [250.0, 0.0, 0.0, 250.0]
+
+[insertar vídeo]
+
+### Vídeo 2.
+
+Se ha modificado la matriz M.
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [5.0, 0.0, 0.0, 5.0]
+
+    B: [100.0, 0.0, 0.0, 100.0]
+
+    K: [250.0, 0.0, 0.0, 250.0]
+
+[insertar vídeo]
+
+### Vídeo 3.
+
+Se ha modificado la matriz B.
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [1.0, 0.0, 0.0, 1.0]
+
+    B: [500.0, 0.0, 0.0, 500.0]
+
+    K: [250.0, 0.0, 0.0, 250.0]
+
+[insertar vídeo]
+
+### Vídeo 4.
+
+Se ha modificado la matriz K
+
+impedance_controller:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+    M: [1.0, 0.0, 0.0, 1.0]
+
+    B: [100.0, 0.0, 0.0, 100.0]
+
+    K: [1250.0, 0.0, 0.0, 1250.0]
+
+[insertar vídeo]
