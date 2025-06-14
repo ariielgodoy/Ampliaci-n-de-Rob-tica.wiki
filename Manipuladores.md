@@ -578,7 +578,7 @@ impedance_controller:
 
     K: [250.0, 0.0, 0.0, 250.0]
 
-[insertar vídeo]
+[video1_efectoCambioParametro_Practica4.webm](https://github.com/user-attachments/assets/f930883d-d7d2-4cd7-9af5-65cdaf42ff58)
 
 #### Vídeo 2.
 
@@ -612,7 +612,7 @@ impedance_controller:
 
     K: [250.0, 0.0, 0.0, 250.0]
 
-[insertar vídeo]
+[video2_efectoCambioParametroM_Practica4.webm](https://github.com/user-attachments/assets/2c05ad1e-adef-4905-b658-2d2e78e1f51f)
 
 #### Vídeo 3.
 
@@ -646,7 +646,7 @@ impedance_controller:
 
     K: [250.0, 0.0, 0.0, 250.0]
 
-[insertar vídeo]
+[video3efectoCambioParametroB.webm](https://github.com/user-attachments/assets/ddc1c36e-d876-407d-9171-3c10f793a78e)
 
 #### Vídeo 4.
 
@@ -680,7 +680,7 @@ impedance_controller:
 
     K: [1250.0, 0.0, 0.0, 1250.0]
 
-[insertar vídeo]
+[video4efectoCambioParametroPractica4.webm](https://github.com/user-attachments/assets/e495cb74-aede-4f90-9d05-5027fd217dd4)
 
 ### Visualización cambio de impedancias en ejes X e Y
 
@@ -716,7 +716,7 @@ impedance_controller:
 
     K: [300.0, 0.0, 0.0, 300.0]
 
-[insertar vídeo]
+[video1HIXeY.webm](https://github.com/user-attachments/assets/0fa3fdf9-815d-422b-bb73-420444367ec1)
 
 #### Vídeo 2.
 
@@ -750,7 +750,8 @@ impedance_controller:
 
     K: [20.0, 0.0, 0.0, 20.0]
 
-[insertar vídeo]
+[video2LIXeY.webm](https://github.com/user-attachments/assets/7e97500e-9c48-4790-8a4e-5245eea92e6b)
+
 
 #### Vídeo 3.
 
@@ -784,7 +785,8 @@ impedance_controller:
 
     K: [30.0, 0.0, 0.0, 300.0]
 
-[insertar vídeo]
+[video3HIYLIX.webm](https://github.com/user-attachments/assets/1a668dee-9da0-4487-8a84-00114c6aeb03)
+
 
 #### Vídeo 4.
 
@@ -818,7 +820,8 @@ impedance_controller:
 
     K: [300.0, 0.0, 0.0, 30.0]
 
-[insertar vídeo]
+[video4LIYHIX.webm](https://github.com/user-attachments/assets/f9cb07a8-079d-4c6b-a117-482c59ad5d04)
+
 
 ## Cambio en el punto de equilibrio
 
