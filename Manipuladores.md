@@ -539,6 +539,7 @@ dynamics_cancellation:
 
 ### Fuerzas externas
 
+[FuerzasExternasP3.webm](https://github.com/user-attachments/assets/25ca5a77-7e41-4562-9ee8-d7e97681d3f7)
 
 
 
