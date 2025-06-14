@@ -606,18 +606,18 @@ impedance_controller:
 
 ### Vídeo 1
 
-x=x0,y=y0
+x=1.3071,y=0.701
 
 [insertar vídeo]
 
 ### Vídeo 2
 
-x=x1,y=y1
+x=2.6142,y=1.402
 
 [insertar vídeo]
 
 ### Vídeo 3
 
-x=x2,y=y2
+x=0.65351,y=0.35051
 
 [insertar vídeo]
