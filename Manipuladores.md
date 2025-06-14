@@ -165,11 +165,13 @@ uma_arm_dynamics:
 
 ## Compensación de la gravedad, simulación.
 
-[insertar video]
+[gravity_compensation.webm](https://github.com/user-attachments/assets/47fcdbc4-0689-4e5a-869a-c6d288874f2c)
+
 
 ## Linealización por control dinámico inverso, implementación y lanzamiento.
 
-[insertar vídeo de la respuesta a la trayectoria cúbica]
+[TrayectoriaCubicaP3.webm](https://github.com/user-attachments/assets/7d3bc969-f01e-45cc-9ce1-2e8926969641)
+
 
 ## Experimentos
 
