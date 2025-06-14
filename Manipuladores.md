@@ -235,7 +235,8 @@ gravity_compensation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[GravityM1.webm](https://github.com/user-attachments/assets/e9813fae-1af2-4b11-87b8-ce35e164fec6)
+
 
 #### Vídeo 3
 
@@ -264,7 +265,8 @@ gravity_compensation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[GravityM2.webm](https://github.com/user-attachments/assets/dc8c9abb-3bf9-48cb-80af-587be887b139)
+
 
 #### Vídeo 4
 
@@ -294,7 +296,8 @@ gravity_compensation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[GravityL1.webm](https://github.com/user-attachments/assets/8cf5f2ab-3fe0-4514-b58c-045e418b446a)
+
 
 #### Vídeo 5
 
@@ -324,7 +327,8 @@ gravity_compensation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[GravityL2.webm](https://github.com/user-attachments/assets/1457ae35-f480-4478-9ec1-a3d718058c1c)
+
 
 ### dynamics_cancellation
 
@@ -370,7 +374,7 @@ dynamics_cancellation:
 
     frequency: 1000.0
 
-    m1: 15.0
+    m1: 3.5
 
     m2: 2.0
 
@@ -386,7 +390,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[CambioM1DinamicP2.webm](https://github.com/user-attachments/assets/eba5996e-acb8-463b-8f77-0e91221bc61a)
+
+[DynamicM1.webm](https://github.com/user-attachments/assets/a6459e50-a8b4-4d68-b5b9-0e09172cf536)
 
 
 #### Vídeo 3
@@ -402,7 +407,7 @@ dynamics_cancellation:
 
     m1: 3.0
 
-    m2: 10.0
+    m2: 2.5
 
     l1: 1.0
 
@@ -416,7 +421,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[Cambiom2Dinamic.webm](https://github.com/user-attachments/assets/07e8f9d7-fa5d-4719-b815-97ec0a510e59)
+
+[DynamicM2.webm](https://github.com/user-attachments/assets/b35d868c-70f7-4e5d-bbef-9bd308fb8b42)
 
 
 #### Vídeo 4
@@ -435,7 +441,7 @@ dynamics_cancellation:
 
     m2: 2.0
 
-    l1: 5.0
+    l1: 1.2
 
     l2: 0.6
 
@@ -447,7 +453,7 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[cambiol1DinamicP3.webm](https://github.com/user-attachments/assets/f7d6e254-07e5-46d4-b8c9-c05194db78c5)
+[DynamicL1.webm](https://github.com/user-attachments/assets/fd1df737-3a50-4f8c-bda8-06e338c21e76)
 
 
 #### Vídeo 5
@@ -468,7 +474,7 @@ dynamics_cancellation:
 
     l1: 1.0
 
-    l2: 3.0
+    l2: 0.8
 
     b1: 5.0
 
@@ -478,7 +484,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[cambiol2DinamicP3.webm](https://github.com/user-attachments/assets/d152e4d6-727e-42df-ae48-93a3cfc81f83)
+[DynamicL2.webm](https://github.com/user-attachments/assets/f80a80ee-4c79-468b-a334-09b0e1c449d0)
+
 
 
 #### Vídeo 6
@@ -501,7 +508,7 @@ dynamics_cancellation:
 
     l2: 0.6
 
-    b1: 10.0
+    b1: 5.7
 
     b2: 5.0
 
@@ -509,7 +516,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[cambiob1DinamicP3.webm](https://github.com/user-attachments/assets/6d79f3f2-f41d-4745-8bee-327aa2de5bfa)
+
+[DynamicB1.webm](https://github.com/user-attachments/assets/db5655c4-a263-4c03-be88-ccb7950b089a)
 
 
 #### Vídeo 7
@@ -534,14 +542,14 @@ dynamics_cancellation:
 
     b1: 5.0
 
-    b2: 10.0
+    b2: 5.7
 
     g: 9.81
 
     q0: [0.785398, -0.785398]
 
+[DynamicB2.webm](https://github.com/user-attachments/assets/d5c693ce-76a8-41f7-91e2-a87976c954e8)
 
-[cambiob2DinamicP3.webm](https://github.com/user-attachments/assets/5c8dbcc4-1312-4b2c-98cc-47de66f69efe)
 
 ### Fuerzas externas
 
