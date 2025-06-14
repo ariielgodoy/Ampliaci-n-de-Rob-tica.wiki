@@ -535,6 +535,8 @@ dynamics_cancellation:
 
 [insertar vídeo]
 
+### Fuerzas externas
+
 
 
 
