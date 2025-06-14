@@ -386,7 +386,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[CambioM1DinamicP2.webm](https://github.com/user-attachments/assets/eba5996e-acb8-463b-8f77-0e91221bc61a)
+
 
 #### Vídeo 3
 
@@ -415,7 +416,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[Cambiom2Dinamic.webm](https://github.com/user-attachments/assets/07e8f9d7-fa5d-4719-b815-97ec0a510e59)
+
 
 #### Vídeo 4
 
@@ -445,7 +447,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[cambiol1DinamicP3.webm](https://github.com/user-attachments/assets/f7d6e254-07e5-46d4-b8c9-c05194db78c5)
+
 
 #### Vídeo 5
 
@@ -475,7 +478,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[cambiol2DinamicP3.webm](https://github.com/user-attachments/assets/d152e4d6-727e-42df-ae48-93a3cfc81f83)
+
 
 #### Vídeo 6
 
@@ -505,7 +509,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[cambiob1DinamicP3.webm](https://github.com/user-attachments/assets/6d79f3f2-f41d-4745-8bee-327aa2de5bfa)
+
 
 #### Vídeo 7
 
@@ -535,7 +540,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+
+[cambiob2DinamicP3.webm](https://github.com/user-attachments/assets/5c8dbcc4-1312-4b2c-98cc-47de66f69efe)
 
 ### Fuerzas externas
 
