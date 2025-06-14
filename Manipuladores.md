@@ -173,7 +173,9 @@ uma_arm_dynamics:
 
 ## Experimentos
 
-### Vídeo 1
+### gravity_compensation
+
+#### Vídeo 1
 
 En este vídeo no se modifican los valores
 
@@ -203,7 +205,7 @@ gravity_compensation:
 
 [insertar vídeo]
 
-### Vídeo 2
+#### Vídeo 2
 
 En este vídeo se ha modificado m1
 
@@ -233,7 +235,7 @@ gravity_compensation:
 
 [insertar vídeo]
 
-### Vídeo 3
+#### Vídeo 3
 
 En este vídeo se ha modificado m2.
 Los parámetros son:
@@ -262,7 +264,7 @@ gravity_compensation:
 
 [insertar vídeo]
 
-### Vídeo 4
+#### Vídeo 4
 
 En este vídeo se ha modificado l1
 
@@ -292,7 +294,7 @@ gravity_compensation:
 
 [insertar vídeo]
 
-### Vídeo 5
+#### Vídeo 5
 
 En este vídeo se ha modificado l2
 
@@ -321,6 +323,220 @@ gravity_compensation:
     q0: [0.785398, -0.785398]
 
 [insertar vídeo]
+
+### dynamics_cancellation
+
+#### Vídeo 1
+
+En este vídeo no se modifican los valores
+
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+#### Vídeo 2
+
+En este vídeo se ha modificado m1
+
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 15.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+#### Vídeo 3
+
+En este vídeo se ha modificado m2.
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 10.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+#### Vídeo 4
+
+En este vídeo se ha modificado l1
+
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 5.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+#### Vídeo 5
+
+En este vídeo se ha modificado l2
+
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 3.0
+
+    b1: 5.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+#### Vídeo 6
+
+En este vídeo se ha modificado b1
+
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 10.0
+
+    b2: 5.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+#### Vídeo 7
+
+En este vídeo se ha modificado b2
+
+Los parámetros son:
+
+dynamics_cancellation:
+
+  ros__parameters:
+
+    frequency: 1000.0
+
+    m1: 3.0
+
+    m2: 2.0
+
+    l1: 1.0
+
+    l2: 0.6
+
+    b1: 5.0
+
+    b2: 10.0
+
+    g: 9.81
+
+    q0: [0.785398, -0.785398]
+
+[insertar vídeo]
+
+
+
 
 # Práctica 4. Control de Impedancia.
 
