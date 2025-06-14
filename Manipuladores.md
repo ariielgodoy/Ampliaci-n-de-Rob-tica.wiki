@@ -831,16 +831,20 @@ impedance_controller:
 
 x=1.3071,y=0.701
 
-[insertar vídeo]
+https://github.com/user-attachments/assets/a8fda1e6-c8e2-4300-8e55-060633494476
+
 
 ### Vídeo 2
 
-x=2.6142,y=1.402
+x=1.6,y=1.402
 
-[insertar vídeo]
+https://github.com/user-attachments/assets/512bb7c1-c653-4aa1-a66f-44a07afd87d1
+
 
 ### Vídeo 3
 
-x=0.65351,y=0.35051
+x=-1.3071,y=-0.701
 
-[insertar vídeo]
+
+https://github.com/user-attachments/assets/80a09a58-d6e5-4824-9ee9-7f70e62e425f
+
