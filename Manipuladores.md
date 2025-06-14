@@ -219,7 +219,7 @@ gravity_compensation:
 
     frequency: 1000.0
 
-    m1: 15.0
+    m1: 3.5
 
     m2: 2.0
 
@@ -250,7 +250,7 @@ gravity_compensation:
 
     m1: 3.0
 
-    m2: 10.0
+    m2: 2.5
 
     l1: 1.0
 
@@ -282,7 +282,7 @@ gravity_compensation:
 
     m2: 2.0
 
-    l1: 5.0
+    l1: 1.2
 
     l2: 0.6
 
@@ -314,7 +314,7 @@ gravity_compensation:
 
     l1: 1.0
 
-    l2: 3.0
+    l2: 0.8
 
     b1: 5.0
 
@@ -348,7 +348,7 @@ dynamics_cancellation:
 
     l2: 0.6
 
-    b1: 5.0
+    b1: 5.8
 
     b2: 5.0
 
@@ -380,7 +380,7 @@ dynamics_cancellation:
 
     b1: 5.0
 
-    b2: 5.0
+    b2: 5.8
 
     g: 9.81
 
