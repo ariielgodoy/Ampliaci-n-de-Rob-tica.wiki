@@ -57,6 +57,9 @@ uma_arm_dynamics:
 
     q0: [0.785398, -0.785398]
 
+[VideoM1.webm](https://github.com/user-attachments/assets/0ae9aa55-ddaf-4a36-943c-ab27f0cb7196)
+
+
 ### Vídeo 3
 
 La simulación 3 tiene como parámetros:
@@ -82,6 +85,9 @@ uma_arm_dynamics:
     g: 9.81
 
     q0: [0.785398, -0.785398]
+
+[VideoM2.webm](https://github.com/user-attachments/assets/dc8a9c86-6c25-408e-9632-bc83bcc4a69e)
+
 
 ### Vídeo 4
 
@@ -109,6 +115,9 @@ uma_arm_dynamics:
 
     q0: [0.785398, -0.785398]
 
+[VideoB1.webm](https://github.com/user-attachments/assets/e33772b5-0274-46a8-94e1-91f173e8347c)
+
+
 ### Vídeo 5
 
 La simulación 5 tiene como parámetros:
@@ -135,6 +144,9 @@ uma_arm_dynamics:
 
     q0: [0.785398, -0.785398]
 
+[VideoB2.webm](https://github.com/user-attachments/assets/9a0eb4c5-3695-4c45-a3be-997936197389)
+
+
 ### Vídeo 6
 
 La simulación 6 tiene como parámetros:
@@ -160,6 +172,9 @@ uma_arm_dynamics:
     g: 3.81
 
     q0: [0.785398, -0.785398]
+
+[VideoG.webm](https://github.com/user-attachments/assets/15f69449-6587-4d20-94e1-3883ac730076)
+
 
 # Práctica 3: Control de Dinámicas Inversas
 
