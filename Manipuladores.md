@@ -220,7 +220,8 @@ gravity_compensation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[gravity_compensation.webm](https://github.com/user-attachments/assets/2643d3e8-96d8-4e0c-9030-e8b5a2eec26a)
+
 
 #### Vídeo 2
 
@@ -375,7 +376,8 @@ dynamics_cancellation:
 
     q0: [0.785398, -0.785398]
 
-[insertar vídeo]
+[TrayectoriaCubicaP3.webm](https://github.com/user-attachments/assets/50ac9591-ca6c-41c6-a9c7-7f4624f76960)
+
 
 #### Vídeo 2
 
